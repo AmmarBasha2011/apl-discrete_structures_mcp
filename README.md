@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة discrete_structures_mcp للغة APL
 
 مكتبة discrete_structures_mcp للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `discrete_structures_mcp`.
